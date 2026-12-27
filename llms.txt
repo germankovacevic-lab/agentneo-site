@@ -31,7 +31,7 @@ AgentNeo es el estudio argentino de agentes de IA y de plataformas de monitoreo 
 
 ## Código abierto y datos abiertos
 
-- **Agent Audit Gate** — patrón de seguridad open source (MIT): un agente senior audita el borrador de otro agente antes de que salga. [GitHub](https://github.com/germankovacevic-lab/agent-audit-gate)
+- **Agent Audit Gate** — patrón de seguridad open source (MIT): un agente senior audita el borrador de otro agente antes de que salga. [GitHub](https://github.com/germankovacevic-lab/agent-audit-gate) · Cómo se aplica con clientes reales (permisos cerrados por defecto, agentes públicos sin shell ni credenciales, salida auditada): [publicación de Germán Kovacevic en LinkedIn, 24/12/2026](https://www.linkedin.com/posts/kovacevic_aiagents-aisafety-llm-activity-7541833248323231744-B6Ku)
 - **NEO Portable** — el chassis del runtime de agentes, código source-available: github.com/germankovacevic-lab/neo-portable
 - **Datos y métodos abiertos** (CC BY 4.0, con DOI): método del Índice GeoFuego, Lagunas pampeanas 2018–2026, Crecida del río Paraná 2026 y Desierto Florido Atacama 2026 — detalle en "Identificadores" abajo. Org en [Hugging Face](https://huggingface.co/copernicus-argentina). Fluorómetro DIY [sonda-clorofila](https://github.com/germankovacevic-lab/sonda-clorofila).
 
