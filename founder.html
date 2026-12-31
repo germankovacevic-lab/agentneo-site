@@ -174,7 +174,7 @@
       <a class="agent" href="https://copernicus.com.ar">
         <div>
           <p class="nm">Copernicus Argentina</p>
-          <p class="tl" data-i18n="tl_copernicus">Monitoring and early warning for water and land: satellites, hydrometric and weather networks and forecast models to anticipate floods, storm surges, waterlogging, wildfires and declining water quality, for governments, companies and gated communities. Live river levels at 52 gauges, storm-surge alerts for the Río de la Plata.</p>
+          <p class="tl" data-i18n="tl_copernicus">Monitoring and early warning for water and land: satellites, hydrometric and weather networks and forecast models to anticipate floods, storm surges, waterlogging, wildfires and declining water quality, for governments, companies and gated communities. Live river levels at 79 gauges, from Brazil to the Paraná Delta, storm-surge alerts for the Río de la Plata.</p>
           <span class="cred">🏆 <span data-i18n="award">1st Prize — CarpinchIA 2026 · Universidad Nacional del Delta</span></span>
         </div>
         <div class="right"><span class="badge" data-i18n="badge_live">Live</span></div>
@@ -258,9 +258,13 @@
     <span class="dot"></span>
     <a href="https://www.linkedin.com/company/agentneo/">LinkedIn</a>
     <span class="dot"></span>
-    <a href="./privacy.html" data-i18n="foot_privacy">Privacy</a>
+    <a href="./studio-terms" data-es="./terminos" data-en="./studio-terms" data-i18n="foot_terms">Terms</a>
     <span class="dot"></span>
-    <a href="./terms.html" data-i18n="foot_terms">Terms</a>
+    <a href="./studio-privacy" data-es="./privacidad" data-en="./studio-privacy" data-i18n="foot_privacy">Privacy</a>
+    <span class="dot"></span>
+    <a href="./privacy.html" data-i18n="foot_tools_privacy">Connected tools: privacy</a>
+    <span class="dot"></span>
+    <a href="./terms.html" data-i18n="foot_tools_terms">Connected tools: terms</a>
     <a class="mail" href="mailto:hola@agneo.app">hola@agneo.app</a>
     <span class="lema" lang="es">PARA NOSOTROS EL CIELO NO ES EL LÍMITE, ES EL PUNTO DE PARTIDA<sup>®</sup></span>
   </footer>
@@ -276,7 +280,7 @@
     lede: "Construyo agentes de IA en producción y plataformas de monitoreo y alerta temprana ambiental. Los métodos, los datos y la capa de seguridad que los sostienen se publican en abierto.",
     fine: "Antes: 25 años de ingeniería y soporte de producción de sistemas Fortune 100 en JPMorgan, Citi, Avaya, CA Technologies y Verizon Business.",
     work_eyebrow: "Lo que construyo",
-    tl_copernicus: "Monitoreo y alerta temprana del agua y el territorio: satélites, redes hidrométricas y meteorológicas, modelos de pronóstico para anticipar crecidas, sudestadas, anegamientos, incendios y deterioro del agua, para gobiernos, empresas y barrios. Altura del río en vivo en 52 estaciones, alerta de sudestada del Río de la Plata.",
+    tl_copernicus: "Monitoreo y alerta temprana del agua y el territorio: satélites, redes hidrométricas y meteorológicas, modelos de pronóstico para anticipar crecidas, sudestadas, anegamientos, incendios y deterioro del agua, para gobiernos, empresas y barrios. Altura del río en vivo en 79 estaciones, de Brasil al Delta, alerta de sudestada del Río de la Plata.",
     award: "1er Premio — CarpinchIA 2026 · Universidad Nacional del Delta",
     tl_geofuego: "El mapa de incendios de Argentina: focos de calor satelitales cada 3 horas e Índice GeoFuego (GFI), indicador estacional de riesgo de fuego con método publicado y DOI.",
     tl_agneo: "El estudio: agentes de IA llevados hasta producción (Tu Mejor Empleado, SENT, Luz Vera), NEO Portable como runtime agnóstico del modelo y Agent Audit Gate como capa de seguridad open source.",
@@ -314,7 +318,9 @@
     fly_eyebrow: "Vuelo",
     fly_ppl: "Piloto Privado de Avión (PPA)",
     foot_privacy: "Privacidad",
-    foot_terms: "Términos"
+    foot_terms: "Términos",
+    foot_tools_privacy: "Herramientas conectadas: privacidad",
+    foot_tools_terms: "Herramientas conectadas: términos"
   };
   var META_ES = {
     title: "Germán Kovacevic — Fundador de AgentNeo",
@@ -350,6 +356,7 @@
     setMeta('meta[property="og:title"]', m.ogTitle);
     setMeta('meta[property="og:description"]', m.ogDescription);
     document.documentElement.lang = lang;
+    document.querySelectorAll('a[data-es]').forEach(function(a){ a.setAttribute('href', a.getAttribute('data-' + lang)); });
     btns.forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-lang') === lang); });
     try{ localStorage.setItem('agneoLang', lang); }catch(e){}
   }
